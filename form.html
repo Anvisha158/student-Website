@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <hr>
+    <h2>Personal Details</h2>
+    <label for="name">First Name: </label>
+    <input type="text " name="name" placeholder="eg:-anvijs" required>
+    <br><br>
+    <label for="name">Last Name: </label>
+    <input type="text " name="name" placeholder="eg:kgj" required>
+    <br><br>
+    <label for="dob">DOB: </label>
+    <input type="date" name="dob" placeholder="eg:-anvijs" required>
+    <br><br>
+    Gender:   <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+        <br><br>
+        <h2>Contact Information</h2>
+        <label for="email">Email id</label>
+        <input type="email" name="email" placeholder="eg:akjjhks@gmail.com" id="email" required>
+        <br><br>
+        <label for="phone" > Phone Number</label>
+
+        <input type="tel" name="phone" id="phone" placeholder="9565412356" required>
+        <br><br>
+        <label for="address">Address</label>
+        <br>
+        <textarea name="address" id="address" cols="20" rows="5" placeholder="your address"></textarea>
+        <br><br>
+        <h2>Academic Detail</h2>
+        <label for="course">Select Address</label>
+        <select name="course" id="course">
+            <option value="B-tech"> B-tech
+                <optgroup label="Branch">
+
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="MECH">MECH</option>
+                <option value="CIVIL">CIVIL</option>
+                <option value="Other">Other</option>
+                </optgroup>
+        </option>
+        <option value="B-sc">B-sc
+            <optgroup label="branch">branch
+                <option value="Maths">Maths</option>
+                <option value="physics">Physics</option>
+                <option value="chemistry">Chemistry</option>
+                <option value="Biology">Biology</option>
+                <option value="other">Other</option>
+            </optgroup>
+        </option>
+        <option value="B-com">B-com</option>
+        <option value="BA">BA</option>
+        <option value="BCA">BCA</option>
+        <option value="other">Other</option>
+        </select>
+        <br><br>
+        <label for="Year">Year of study</label>
+        <select name="Year" id="Year">
+            <option value="1st">1st year </option>
+            <option value="2nd">2nd year</option>
+            <option value="3rd">3rd year</option>
+            <option value="4th">4th year</option>
+            <option value="other">other</option>
+        </select>
+        <br><br>
+        <p>Languages Knows</p>
+        <input type="checkbox" id="eng"name=lang value="eng">
+        <label for="eng">English</label>
+
+        <input type="checkbox" id="hin"name=lang value="hin">
+        <label for="hin">Hindi</label>
+
+        <input type="checkbox" id="other"name=lang value="other">
+        <label for="eng">Other</label>
+        <br>
+        <label>if Other</label>
+        <textarea name="other" id="other" cols="5" row="5"></textarea>
+        <br><br>
+        <label for="photo">Upload self photo</label>
+        <input type="file" name="photo" id="photo" required>
+        <br><br>
+        <button type="submit">submit</button>
+        <button type="rest">reset</button>
+        <p><a href="media.html">Save & Next</a></p>
+
+        
+
+     
+
+</body>
+</html>
